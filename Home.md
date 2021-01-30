@@ -10,3 +10,4 @@ dflksdf sjdlfh shjfd fghjdfksjdfh hskfdskfjk hsjkfjhs djkfskjdf sdkfkjsdf hjsdkf
 1. hrhkwejrh hwkerjkh hk
 1. hjkhr hjkwhre kwjkerh whejk
 
+![Test Diagram](https://github.com/smarti-zz/1sttest/blob/master/testdiagram.png)
